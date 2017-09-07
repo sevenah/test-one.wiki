@@ -1,20 +1,5 @@
 root@A05GCBCNAPP1A/ # su - wascn                                                                                                                                                               
-                                                                                                                   
-wascn@A05GCBCNAPP1A:/home/wascn>ls
-0106/                                        ad_infosys.txt                               fatal_FI_requests.sh                         oradiag_wascn/
-CRMJars/                                     all_row_count.sql                            finacleinstall.sh.cache                      pbp_rpt.jsf
-Cache/                                       app.lst                                      finb.lst                                     profile.txt
-ErrorAuditlogs/                              app0.lst                                     globle.css                                   rc.wascn
-HTTP/                                        backup/                                      intobficonPackProc_cm.com_safe_prod          rc.wascn_11DEC2016FROMETC
-InstallerWork/                               chksum.lst                                   intobficonbo001_wms_china.sql_safe_prod      rc.wascn_WITHRI                                         
-JASPER.tar                                   cleantemp_wascn.sh                           listrib.txt                                  rib.lst                                                 
-JRXML.tar                                    close.html                                   mipmiscdet_custom.jsp_safe_prod              ribtme.lst                                              
-LicenseBackup.dat                            crm_jars.txt                                 mipmiscdet_custom_INFENG.js_safe_prod        ribtw.lst                                               
-MdbFatals.txt                                custom-map_safe_prod                         mnprt_mnprtTabResource_INFENG.js_safe_prod   rowcount.sql                                            
-Rajiv.tar                                    customhelp.properties_safe_prod              mnprtprops.js_safe_prod                      start_wascn.sh                                          
-RibFatals.txt                                customtab.js_safe_prod                       mrpt_mrptTabResource_INFENG.js_safe_prod     stop_wascn.sh                                           
-TASK_1680.sh                                 error.html                                   mrptprops.js_safe_prod                       timeout_FI_requests.sh                                  
-TEST/                                        error.html_safe_ssoadmin                     mtree/                                       tran_rpt.jsf                                            
+                                            
 wascn@A05GCBCNAPP1A:/home/wascn>./stop_wascn.sh                                                                                                                                                
 ADMU0116I: Tool information is being logged in file                                                                                                                                            
            /usr/IBM/WebSphere/AppServer/profiles/gcbcnapp1a-cn/logs/gcbcnapp1a-cn/stopServer.log                                                                                               
